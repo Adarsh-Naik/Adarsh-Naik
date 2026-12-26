@@ -14,7 +14,7 @@
 
 - 📫 How to reach me **adarshanaik214@gmail.com**
 
-- 📄 Know about my experiences **[https://docs.google.com/document/d/1Y91DM-GvjU0opcQYmQEBvrCGhGdRgch8dEPM2Pgfi7w/edit?usp=sharing](https://docs.google.com/document/d/1Y91DM-GvjU0opcQYmQEBvrCGhGdRgch8dEPM2Pgfi7w/edit?usp=sharing)**
+- 📄 Know about my experiences **[https://drive.google.com/file/d/1zx79bzA_6zR2ReQXADtIJ_BhREPUVPGk/view?usp=sharing](https://drive.google.com/file/d/1zx79bzA_6zR2ReQXADtIJ_BhREPUVPGk/view?usp=sharing)**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
